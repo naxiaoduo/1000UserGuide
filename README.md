@@ -321,6 +321,8 @@
 
  - [牛牛导航](https://aoh.cc/contribute )：资源导航网站，支持开发者提交收录产品。
 
+ - [BotsTest](https://botstest.com/)：机器人与具身智能资源目录，收录机器人产品、开发工具、模型、数据集与评测项目。[Community 方案免费提交](https://botstest.com/submit/)，可选升级。
+
  - [乐易AI导航](https://leiydz.com/contribute )：集热门网址导航、资源下载、新闻资讯于一体的导航网站，收录内容仅包括：1.内容优质且大多原创内容的博客。2.有实际用处的工具站点。
 
  - [电商导航网](https://www.dianshangdaohang.cn/shoulu/ )：收录电商相关的网站、工具产品。
