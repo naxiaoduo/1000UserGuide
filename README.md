@@ -657,6 +657,8 @@
 
  - [Full Stack AI](https://fullstackai.co/submit-a-tool/ )：一个致力于探索最佳AI工具并教授如何使用它们的平台。
 
+ - [Tool Index](https://toolindex.net/submit )：一个精选的AI工具、SaaS和开发者软件目录，添加回链即可免费提交，也可付费加快上线。
+
  - [PoweredbyAI](https://poweredbyai.app/submit-tool )：一个提供免费在线AI工具的网站，可以找到各种类型的AI工具，涵盖了多个领域和应用场景。
 
  - [Paxi](https://paxi.ai/submit )：一个在线平台，提供各种基于人工智能的工具和应用程序，涵盖多个领域和用途。
