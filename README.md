@@ -444,6 +444,7 @@
  - [10words](https://10words.io/ )：用 10 个或更少的单词发现新的应用程序和初创公司。
 
  - [MicroLaunch](https://microlaunch.net/ )：一个产品和创业公司的排名和投票平台。
+ - [RankInPublic](https://rankinpublic.xyz/)：面向独立开发者和 SaaS 的产品发布与排行榜平台（DR 55），支持免费提交、免费获取 Dofollow 外链，并提供免登录 Agent API（`POST https://rankinpublic.xyz/api/agent/submit`，文档见 `/llms.txt`）。
 
  - [Fiddy](https://fiddy.co/ )：最佳新独立黑客副项目的每周排行榜，开发者可以免费提交自己的项目。
 
